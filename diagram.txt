@@ -1,0 +1,10 @@
+Rule: F(n)=F(n-1)+k*F(n-2), where n is number of months and k is number of pairs
+I will use this **input** (n=5, k=3) as an example.
+
+F(1)=1
+F(2)=1
+F(3)=F(2)+3*F(1)=4
+F(4)=F(3)+3*F(2)=7
+F(5)=F(4)+3*F(3)=19
+
+So our **output** is 19
