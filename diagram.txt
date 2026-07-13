@@ -1,3 +1,4 @@
+Original equation is F(n)=F(n-1)+F(n-2), but we will be using modified equation because we have given the number of pairs
 Rule: F(n)=F(n-1)+k*F(n-2), where n is number of months and k is number of pairs
 I will use this **input** (n=5, k=3) as an example.
 
